@@ -1,0 +1,1 @@
+Welcome to Dynasty Wiki!
